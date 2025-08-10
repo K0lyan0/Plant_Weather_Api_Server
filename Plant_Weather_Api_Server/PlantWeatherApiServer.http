@@ -1,0 +1,11 @@
+@PlantWeatherApiServerHostAddress = http://localhost:5045
+
+GET {{Plant_Weather_Api_Server_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{Plant_Weather_Api_Server_HostAddress}}/todos/1
+Accept: application/json
+
+###
